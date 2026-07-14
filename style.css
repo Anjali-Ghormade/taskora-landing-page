@@ -27,7 +27,7 @@ nav{
 }
 .logo img{
     padding-top: 5px;
-    height: 100px;
+    height: 60px;
     width: 130px;
     object-fit: cover;
 }
@@ -814,13 +814,13 @@ nav{
 }
  @media(max-width:768px) {
     nav{
-        height: 60px;
+        height: 70px;
         width: 100%;
        
     }
     .logo img{
   
-    height: 100px;
+    height: 70px;
     width: 120px;
     object-fit: cover;
     }
@@ -912,7 +912,7 @@ nav{
     background-color: #e9d5ff;
     height: fit-content;
     border-radius: 30px;
-    margin-left: 150px;
+    margin-left: 120px;
     width: fit-content;
     font-size: 14px;
     margin-top: 20px;
@@ -1350,11 +1350,11 @@ footer{
 /* Tablet responsive */
 @media (min-width: 769px) and (max-width: 1024px)  {
    nav{
-        height: 60px;
+        height: 70px;
         width: 100%;     
     }
     .logo img{
-     height: 80px;
+     height: 70px;
      width: 150px;
      object-fit: cover;
     }
