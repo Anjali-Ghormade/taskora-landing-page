@@ -7,15 +7,16 @@
 - Testimonials
 - Responsive Navigation
 
-  ## Technologies Used
-  - HTML5
-  - CSS3
-  - JavaScript
+## Technologies Used
+- HTML5
+- CSS3
+- JavaScript
 
-  ## Screenshot
+## Screenshot
 
-  ![Landing Page](./screenshots/landing-page.png)
+![Landing Page](./screenshots/landing-page.png)
 
-    ## Live Demo
+## Live Demo
+https://anjali-ghormade.github.io/taskora-landing-page/
 
     
