@@ -417,6 +417,7 @@ nav{
     text-align: center;
     padding-top: 10px;
     font-size: 15px;
+    margin-top: 60px;
     transition: .3s ease;
 }
 .top-heading h5:hover{
@@ -428,6 +429,7 @@ nav{
     text-align: center;
     font-weight: bold;
     padding-top: 20px;
+    margin-bottom: 70px;
 }
 .top-heading h2:hover{
     transform: scale(1.1);
@@ -595,13 +597,11 @@ nav{
  }
  .enthusiasts{
     width: 100%;
-    margin-top: 30px;
-    padding: 50px 30px;
+    padding: 40px 30px;
     display: flex;
     gap: 30px;
     background-color: #ffffff;
     justify-content: space-between;
-    gap: 20px;
 }
 .enthusiast{
     border: 1px solid #e5e7eb;
@@ -812,454 +812,9 @@ nav{
 .box2-head{
     box-shadow: lightgreen;
 }
- @media(max-width:768px) {
-    nav{
-        height: 70px;
-        width: 100%;
-       
-    }
-    .logo img{
-  
-    height: 70px;
-    width: 120px;
-    object-fit: cover;
-    }
-    .nav-links{
-        border-radius: 20px;
-        line-height: 20px;
-        position: absolute;
-        top: 50px;
-        right: 0;
-        background: #1f2937;
-        width: 40%;
-        flex-direction: column;
-        text-align: center;
-        padding: 20px 10px;
-        display: none;
-        color: white;
-        flex-direction: column;
-        border: 1px solid #bdbdbd;
-    } 
-    .nav-btn1{
-     padding: 8px 10px;
-     background: #bdbdbd;
-     color: #0f172a;
-     border-radius: 10px;
-     border: #bdbdbd;
-    }
-   .nav-btn2{
-    margin-right: 0;
-    border-radius: 10px;
-    font-size: 14px;
-   }
-    .nav-links a{
-        font-size: 15px;
-        color: white;
-        font-weight: 400;
-    }
-    .nav-links.active{
-        display: flex;
-    }
-    #hambergur{
-        display: block;
-        font-size: 5vw;
-        color: black;
-        font-weight: 800;
-        padding-right: 20px;
-        
-    }
-    .hero{
-    padding: 20px 20px;
-    width: 100%;
-    display: flex;
-    justify-content: space-between;
-    flex-direction: column;
-    gap: 20px;
-    }
-    .hero-left{
-      width: 100%;
-    }
-   .hero-left h5{
-    
-     font-size: 15px;
-     font-weight: 500; 
-     text-align: center;
-    }
-   .hero-left h1{
-     font-size: 40px;
-    }
-   .hero-left p{
-     font-size: 14px;
-    }
-   .cta-buttons{
-     margin-top: 20px;
-     display: flex;
-     flex-wrap: wrap;
-     gap: 10px;
-   }
-  .cta-1{
-    font-size: 16px;
-    padding: 15px 90px;
-   }
-   .cta-2{
-    font-size: 16px;
-    padding: 15px 97px;
-    margin-left: 0;
-    font-weight: 700;
-   }  
-   .top-heading h5{
-    padding: 10px 8px ;
-    background-color: #e9d5ff;
-    height: fit-content;
-    border-radius: 30px;
-    margin-left: 120px;
-    width: fit-content;
-    font-size: 14px;
-    margin-top: 20px;
-   }
-  .users{
-    display: flex;
-    justify-content: center;
-    flex-wrap: wrap;
-    align-items: center;
-  }
-  .rating{
-    margin-top: 25px;
-    display: flex;
-    flex-direction: column;
-    gap: 4px;
-  }
-  .stars{
-    display: flex;
-    gap: 1px;
-    justify-content: center;
-    align-items: center;
-  }
-  .stars i{
-   font-size: 18px;
-  }
-  .users-img{
-    margin-left: 0;
-  }
-  .rating p{ 
-     font-size: 14px;
-  }
-  .hero-right{
-    width: 100%;
-    padding-top: 20px;
-  }
-  .side-bar{
-    display: none;
-  }
-  .dashboard{
-    width: 100%;
-  }
-  .dashboard-top{
-    padding: 2px 10px;
-    width: 100%;
-    display: flex;
-    justify-content: space-between;
-    gap: 50px;
-    height: 70px;
-      
-   }
-  .dashtop-left{
-    margin-top: 5px;
-    display: flex;
-    flex-direction: column;
-  }
-  .dashboard-top h1{
-    font-size: 19px;
-    padding-bottom: 5px;
-  }
-  .dashboard-top p{
-    font-size: 14px;
-  }
-  .dashtop-left h1 span{
-    font-size: 20px;
-  } 
-  .dashtop-right i{
-    font-size: 22px;
-  }
-  .dashtop-right img{
-     display: none;
-  }
-  .dashboard-center{
-   width: 100%;
-   padding: 20px 10px;
-  }
-  .dash-cards{
-
-   display: flex;
-   flex-wrap: wrap;
-   gap: 30px;
-  }
-  .dash-card{
-    height: 110px;
-    width: 110px;
-    border-radius: 15px;
-    display: flex;
-    flex-direction: column;
-    padding-left: 15px;
-    justify-content: space-around;
-    background-color: #ffffff;
-    box-shadow: 3px 3px 3px 3px rgba(0,0,0,0.05);
-}
-.dash-card p{
-    font-size: 13px;
-    color: #64748b;
-}
-.dash-card h2{
-    color: #0f172a;
-
-}
-.dash-card h6{
-    color: #22c55e;
-    font-size: 14px;
-}
-    .dash-foot{
-     padding: 10px 10px;
-     display: flex;
-     flex-direction: column;
-    }
-   .dash-schedule{
-     width: 100%;
-     padding: 20px 5px;
-     line-height: 40px;
-    }
-    .foot-right{
-        width: 100%;
-    }
-    .foot-btn1{
-     font-size: 16px;
-     width: 100%;
-   }
-  .foot-btn2{
-    font-size: 16px;
-    width: 100%;
-   }
-    .cards{
-        width: 100%;
-        display: flex;
-        flex-direction: column;
-    }
-    .top-heading h2{
-        font-size:22px ;
-    }
-    .card{
-        display: flex;
-        width: 100%;
-        height: fit-content;
-        flex-direction: row;
-        padding: 20px  10px;
-    }
-    .card-data{
-        display: flex;
-        flex-direction: column;
-        padding-left: 20px;
-        margin-bottom: 10px;
-    }
-    .card-data h4{
-        font-size: 18px;
-    }
-    .card-data p{
-        font-size: 14px;
-    }
-    .card i{
-      font-size: 27px;
-      padding: 13px;
-      margin-top: 20px;
-      height: fit-content;
-      border-radius: 15px;
-    }
-    .steps{
-      width: 100%;
-      display: flex;
-      flex-direction: column;
-      padding: 15px;
-    }
-   .step{
-      width: 100%;
-      padding: 15px 10px;
-      display: flex;
-      height: fit-content;
-   }
-   .step h3{
-      font-size: 20px;
-      padding-right: 30px;
-   }
-   .step-data{
-      display: flex;
-      flex-direction: column;
-      margin-left: 20px;
-   }
-   .step-badge{
-      margin-top: 30px;
-  }
-  .step-circle{
-    display: flex;
-    flex-direction: column;
-    gap: 1px;
-    margin-left: 0;
-  }
-  .line{
-    width: 200px;
-     margin-bottom: 0;
-    margin-right: 0;
-  }
-  .step-circle  i{
-    height: 60px;
-    width: 60px;
-    padding: 30px;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    font-size: 30px;
-    margin-top: 30px;
-    margin-left: 10px;
-    border-radius: 50%;
-  }
-  .step p{
-    font-size: 14px;
-    padding-top: 15px;
-    padding-bottom: 0;
-    padding-left: 10px;
-   }
-  .enthusiasts{
-    display: flex;
-    flex-direction: column;
-    justify-content: space-between;
-    gap: 20px;
-   }
-  .enthusiast{
-    width: 100%;
-    display: flex;
-    flex-direction: column-reverse;
-    justify-content: space-between;
-    gap: 20px;
-    padding: 10px  20px;
-    padding-bottom: 25px;
-  }
-  .enthusiasts-data{
-    padding-top: 15px;
-    display: flex;
-    gap: 10px;
-  }
-  .enthusiast p{
-    line-height: 25px;
-  }
-  .enthusiasts-data img{
-    height: 50px;
-    width: 50px;
-    margin-bottom: 20px;
-    margin-right: 10px;
-  }
-  .price-box{
-    width: 100%;
-    margin-top: 30px;
-    padding: 10px 30px;
-    display: flex;
-    flex-direction: column;
-    gap: 10px;
-  }
-  .box{
-    width: 100%;
-  }
-  .box h2{
-    color: #0f172a;
-    padding-top: 10px;
-    padding-bottom: 15px;
-  }
-  .box button{
-    padding: 10px 80px;
-    border-radius: 15px;
-    margin-top: 10px;
-  }
-  .box .btn1{
-    margin-top: 50px;
-  }
-  .box .btn2{
-    margin-top: 50px;
-  }
-  .box .btn3{
-    margin-top: 50px;
-    text-align: center;
-  }
-  .CTA{
-    height: fit-content;
-    width: 100%;
-    padding: 20px;
-
-   }
-  .cta-section{
-    display: flex;
-    flex-direction: column;
-   }
-  .cta-left{
-    padding-left: 50px;
-  }
-  .cta-left img{
-    height: 50px;
-    width: 50px;
-  }
-  .cta-data{
-    line-height: 30px;
-    margin-left: 20px;
-  }
-  .cta-data h2{
-   font-size: 30px;
-   padding-bottom: 20px;
-  }
-  footer{
-    width: 100%;
-  }
-  .footer-box{
-    display: flex;
-    flex-direction: column;
-    padding: 20px 20px;
-    gap: 30px;
-  }
-  .foot-1 img{
-    height: fit-content;
-    width: fit-content;
-   }
-   .foot-1{
-    height: 150px;
-   }
-  .foot-1 p{
-    padding-bottom: 20px;
-  }
-   .foot-2{
-    gap: 15px;
-  }
-  .foot-3{
-    gap: 15px;
-  }
-  .foot-4{
-    gap: 15px;
-  }
-  .footer-box2{
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    padding-bottom: 20px;   
-   }
-   .foot-5 .social-icon{
-    display: flex;
-    gap: 5px;
-    margin-right: 200px;
-   }
-   .foot-5 .social-icon i{
-    font-size: 25px;
-  }
-  .footer-box2{
-    padding-top: 40px;   
-  }
-
-}
 
 footer{
-    padding-top: 50px;
+    padding-top: 70px;
     width: 100%;
     background-color: #ffffff;
 }
@@ -1346,69 +901,511 @@ footer{
     margin-top: 30px;
     padding-bottom: 20px;   
 }
+@media(max-width:768px) {
+nav{
+    height: 70px;
+    width: 100%;
+       
+}
+.logo img{
+  
+    height: 70px;
+    width: 120px;
+    object-fit: cover;
+}
+.nav-links{
+    border-radius: 20px;
+    line-height: 20px;
+    position: absolute;
+    top: 50px;     
+    right: 0;
+    background: #1f2937;
+    width: 40%;
+    flex-direction: column;
+    text-align: center;
+    padding: 20px 10px;
+    display: none;
+    color: white;
+    flex-direction: column;
+    border: 1px solid #bdbdbd;
+} 
+.nav-btn1{
+    padding: 8px 10px;
+    background: #bdbdbd;
+    color: #0f172a;
+    border-radius: 10px;
+    border: #bdbdbd;
+}
+.nav-btn2{
+    margin-right: 0;
+    border-radius: 10px;
+    font-size: 14px;
+}
+.nav-links a{
+    font-size: 15px;
+    color: white;
+    font-weight: 400;
+}
+.nav-links.active{
+    display: flex;
+}
+#hambergur{
+    display: block;
+    font-size: 5vw;
+    color: black;
+    font-weight: 800;
+    padding-right: 20px;    
+}
+.hero{
+    padding: 20px 20px;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    flex-direction: column;
+    gap: 20px;
+}
+.hero-left{
+    width: 100%;
+}
+.hero-left h5{    
+    font-size: 15px;
+    font-weight: 500; 
+    text-align: center;
+}
+.hero-left h1{
+    font-size: 40px;
+}
+.hero-left p{  
+    font-size: 14px;
+}
+.cta-buttons{
+    margin-top: 20px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+.cta-1{
+    font-size: 16px;
+    padding: 15px 90px;
+}
+.cta-2{
+    font-size: 16px;
+    padding: 15px 97px;
+    margin-left: 0;
+    font-weight: 700;
+}  
+.top-heading h5{
+    padding: 10px 8px ;
+    background-color: #e9d5ff;
+    height: fit-content;
+    border-radius: 30px;
+    margin-left: 120px;
+    width: fit-content;
+    font-size: 14px;
+    margin-top: 20px;
+}
+.users{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    align-items: center;
+}
+.rating{
+    margin-top: 25px;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+.stars{
+    display: flex;
+    gap: 1px;
+    justify-content: center;
+    align-items: center;
+}
+.stars i{
+   font-size: 18px;
+}
+.users-img{
+    margin-left: 0;
+}
+.rating p{ 
+    font-size: 14px;
+}
+.hero-right{
+    width: 100%;
+    padding-top: 20px;
+}
+.side-bar{
+    display: none;
+}
+.dashboard{
+    width: 100%;
+}
+.dashboard-top{
+    padding: 2px 10px;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    gap: 50px;
+    height: 70px;      
+}
+.dashtop-left{
+    margin-top: 5px;
+    display: flex;
+    flex-direction: column;
+}
+.dashboard-top h1{
+    font-size: 19px;
+    padding-bottom: 5px;
+}
+.dashboard-top p{
+    font-size: 14px;
+}
+.dashtop-left h1 span{
+    font-size: 20px;
+} 
+.dashtop-right i{
+    font-size: 22px;
+}
+.dashtop-right img{
+    display: none;
+}
+.dashboard-center{
+   width: 100%;
+   padding: 20px 10px;
+}
+.dash-cards{
+   display: flex;
+   flex-wrap: wrap;
+   gap: 30px;
+}
+.dash-card{
+    height: 110px;
+    width: 110px;
+    border-radius: 15px;
+    display: flex;
+    flex-direction: column;
+    padding-left: 15px;
+    justify-content: space-around;
+    background-color: #ffffff;
+    box-shadow: 3px 3px 3px 3px rgba(0,0,0,0.05);
+}
+.dash-card p{
+    font-size: 13px;
+    color: #64748b;
+}
+.dash-card h2{
+    color: #0f172a;
+
+}
+.dash-card h6{
+    color: #22c55e;
+    font-size: 14px;
+}
+.dash-foot{
+    padding: 10px 10px;
+    display: flex;
+    flex-direction: column;
+}
+.dash-schedule{
+    width: 100%;
+    padding: 20px 5px;
+    line-height: 40px;
+}
+.foot-right{
+    width: 100%;
+}
+.foot-btn1{
+    font-size: 16px;
+    width: 100%;
+}
+.foot-btn2{
+    font-size: 16px;
+    width: 100%;
+}
+.cards{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+}
+.top-heading h2{
+    font-size:22px ;
+}
+.card{
+    display: flex;
+    width: 100%;
+    height: fit-content;
+    flex-direction: row;
+    padding: 20px  10px;
+}
+.card-data{
+    display: flex;
+    flex-direction: column;
+    padding-left: 20px;
+    margin-bottom: 10px;
+}
+.card-data h4{
+    font-size: 18px;
+}
+.card-data p{
+    font-size: 14px;
+}
+.card i{
+    font-size: 27px;
+    padding: 13px;
+    margin-top: 20px;
+    height: fit-content;
+    border-radius: 15px;
+}
+.steps{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    padding: 15px;
+}
+.step{
+    width: 100%;
+    padding: 15px 10px;
+    display: flex;
+    height: fit-content;
+}
+.step h3{
+    font-size: 20px;
+    padding-right: 30px;
+}
+.step-data{
+    display: flex;
+    flex-direction: column;
+    margin-left: 20px;
+}
+.step-badge{
+    margin-top: 30px;
+}
+.step-circle{
+    display: flex;
+    flex-direction: column;
+    gap: 1px;
+    margin-left: 0;
+}
+.line{
+    width: 200px;
+    margin-bottom: 0;
+    margin-right: 0;
+}
+.step-circle  i{
+    height: 60px;
+    width: 60px;
+    padding: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 30px;
+    margin-top: 30px;
+    margin-left: 10px;
+    border-radius: 50%;
+}
+.step p{
+    font-size: 14px;
+    padding-top: 15px;
+    padding-bottom: 0;
+    padding-left: 10px;
+}
+.enthusiasts{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 20px;
+}
+.enthusiast{
+    width: 100%;
+    display: flex;
+    flex-direction: column-reverse;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 10px  20px;
+    padding-bottom: 25px;
+}
+.enthusiasts-data{
+    padding-top: 15px;
+    display: flex;
+    gap: 10px;
+}
+.enthusiast p{
+    line-height: 25px;
+}
+.enthusiasts-data img{
+    height: 50px;
+    width: 50px;
+    margin-bottom: 20px;
+    margin-right: 10px;
+}
+.price-box{
+    width: 100%;
+    margin-top: 30px;
+    padding: 10px 30px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.box{
+    width: 100%;
+}
+.box h2{
+    color: #0f172a;
+    padding-top: 10px;
+    padding-bottom: 15px;
+}
+.box button{
+    padding: 10px 80px;
+    border-radius: 15px;
+    margin-top: 10px;
+}
+.box .btn1{
+    margin-top: 50px;
+}
+.box .btn2{
+    margin-top: 50px;
+}
+.box .btn3{
+    margin-top: 50px;
+    text-align: center;
+}
+.CTA{
+    height: fit-content;
+    width: 100%;
+    padding: 20px;
+
+}
+.cta-section{
+    display: flex;
+    flex-direction: column;
+}
+.cta-left{
+    padding-left: 50px;
+}
+.cta-left img{
+    height: 50px;
+    width: 50px;
+}
+.cta-data{
+    line-height: 30px;
+    margin-left: 20px;
+}
+.cta-data h2{
+   font-size: 30px;
+   padding-bottom: 20px;
+}
+footer{
+    width: 100%;
+}
+.footer-box{
+    display: flex;
+    flex-direction: column;
+    padding: 20px 20px;
+    gap: 30px;
+}
+.foot-1 img{
+    height: fit-content;
+    width: fit-content;
+}
+.foot-1{
+    height: 150px;
+}
+.foot-1 p{
+    padding-bottom: 20px;
+}
+.foot-2{
+    gap: 15px;
+}
+.foot-3{
+    gap: 15px;
+}
+.foot-4{
+    gap: 15px;
+}
+.footer-box2{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-bottom: 20px;   
+}
+.foot-5 .social-icon{
+    display: flex;
+    gap: 5px;
+    margin-right: 200px;
+}
+.foot-5 .social-icon i{
+    font-size: 25px;
+}
+.footer-box2{
+    padding-top: 40px;   
+}
+
+}
+
 
 /* Tablet responsive */
 @media (min-width: 769px) and (max-width: 1024px)  {
-   nav{
-        height: 70px;
-        width: 100%;     
-    }
-    .logo img{
-     height: 70px;
-     width: 150px;
-     object-fit: cover;
-    }
-    .nav-links{
-        border-radius: 20px;
-        line-height: 15px;
-        position: absolute;
-        top: 50px;
-        right: 0;
-        background: #1f2937;
-        width: 30%;
-        flex-direction: column;
-        text-align: center;
-        padding: 20px 10px;
-        display: none;
-        color: white;
-        flex-direction: column;
-        border: 1px solid #bdbdbd;
-    } 
-    .nav-btn1{
-        padding: 8px 10px;
-        background: #bdbdbd;
-        color: #0f172a;
-        border-radius: 10px;
-        width: 80%;
-        font-size: 15px;
-        text-align: center;
-        border: #bdbdbd;
-        margin-right: 10px;
-    }
-   .nav-btn2{
+nav{
+    height: 70px;
+    width: 100%;     
+}
+.logo img{
+    height: 70px;
+    width: 150px;
+    object-fit: cover;
+}
+.nav-links{
+    border-radius: 20px;
+    line-height: 15px;
+    position: absolute;
+    top: 50px;
+    right: 0;
+    background: #1f2937;
+    width: 30%;
+    flex-direction: column;
+    text-align: center;
+    padding: 20px 10px;
+    display: none;
+    color: white;
+    flex-direction: column;
+    border: 1px solid #bdbdbd;
+} 
+.nav-btn1{
+    padding: 8px 10px;
+    background: #bdbdbd;
+    color: #0f172a;
+    border-radius: 10px;
+    width: 80%;
+    font-size: 15px;
+    text-align: center;
+    border: #bdbdbd;
+    margin-right: 10px;
+}
+.nav-btn2{
     font-size: 15px;
     margin-left: 35px;
     width: 80%;
     padding: 10px 10px;
     border-radius: 10px;
     font-size: 16px;
-   }
-    .nav-links a{
-        font-size: 15px;
-        color: white;
-        font-weight: 400;
-    }
-    .nav-links.active{
-        display: flex;
-    }
-    #hambergur{
-        display: block;
-        font-size: 30px;
-        color: black;
-        font-weight: 800;
-        padding-right: 20px;
-    }
-   .hero{
+}
+.nav-links a{
+    font-size: 15px;
+    color: white;
+    font-weight: 400;
+}
+.nav-links.active{
+    display: flex;
+}
+#hambergur{
+    display: block;
+    font-size: 30px;
+    color: black;
+    font-weight: 800;
+    padding-right: 20px;
+}
+.hero{
     padding: 50px 20px;
     width: 100%;
     display: flex;
@@ -1416,47 +1413,47 @@ footer{
     flex-direction: column;
     gap: 20px;
     max-width: 600px;
-    }
-    .hero-left{
-      width: 100%;
-    }
-   .hero-left h5{
-     margin-left: 200px;
-     font-size: 18px;
-     padding: 10px 10px;
-     font-weight: 500; 
-     text-align: center;
+}
+.hero-left{
+    width: 100%;
+}
+.hero-left h5{
+    margin-left: 200px;
+    font-size: 18px;
+    padding: 10px 10px;
+    font-weight: 500; 
+    text-align: center;
     
-    }
-   .hero-left h1{
-     font-size: 70px;
-     text-align: center;
-     margin-left: 85px;
-    }
-   .hero-left p{
-     font-size: 18px;
-     text-align: center;
-     padding-left: 90px;
-    }
-   .cta-buttons{
-     margin-top: 20px;
-     display: flex;
-     gap: 18px;
-     margin-left: 110px;
-     text-align: center;
-   }
-  .cta-1{
+}
+.hero-left h1{
+    font-size: 70px;
+    text-align: center;
+    margin-left: 85px;
+}
+.hero-left p{
+    font-size: 18px;
+    text-align: center;
+    padding-left: 90px;
+}
+.cta-buttons{
+    margin-top: 20px;
+    display: flex;
+    gap: 18px;
+    margin-left: 110px;
+    text-align: center;
+}
+.cta-1{
     font-size: 17px;
     padding: 15px 40px;
     text-align: left;
-   }
-   .cta-2{
+}
+.cta-2{
     font-size: 17px;
     padding: 15px 40px;
     margin-left: 0;
     font-weight: 700;
-   }
-   .top-heading h5{
+}
+.top-heading h5{
     padding: 10px 8px ;
     background-color: #e9d5ff;
     height: fit-content;
@@ -1465,36 +1462,36 @@ footer{
     width: fit-content;
     font-size: 14px;
     margin-top: 20px;
-   }
-  .users{
+}
+.users{
     display: flex;
     margin-left: 60px;
     gap: 1px;
     justify-content: space-between;
-  }
-  .users-img{
+}
+.users-img{
     margin-left: 0;
-  }
-  .rating{
+}
+.rating{
     margin-top: 25px;
     display: flex;
     flex-direction: column;
     gap: 4px;
-  }
-  .stars{
+}
+.stars{
     display: flex;
     justify-content: center;
     align-items: center;
-  }
-  .stars i{
+}
+.stars i{
    font-size: 18px;
-  }
-  .rating p{ 
+}
+.rating p{ 
     display: flex;
     align-items: center;
     font-size: 14px;
     justify-content: center;
-  }
+}
   
 .hero-right{
     width: fit-content;
@@ -1710,40 +1707,40 @@ footer{
     font-weight: bold;
     padding-top: 20px;
 }
-   .cards{
-        width: 100%;
-        display: flex;
-        flex-direction: column;
-    }
-    .top-heading h2{
-        font-size:28px ;
-    }
-    .card{
-        display: flex;
-        width: 100%;
-        height: fit-content;
-        flex-direction: row;
-        padding: 20px  10px;
-    }
-    .card-data{
-        display: flex;
-        flex-direction: column;
-        padding-left: 20px;
-        margin-bottom: 10px;
-    }
-    .card-data h4{
-        font-size: 20px;
-    }
-    .card-data p{
-        font-size: 16px;
-    }
-    .card i{
-      font-size: 28px;
-      padding: 13px;
-      margin-top: 20px;
-      height: fit-content;
-      border-radius: 15px;
-    }
+.cards{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+}
+.top-heading h2{
+    font-size:28px ;
+}
+.card{
+    display: flex;
+    width: 100%;
+    height: fit-content;
+    flex-direction: row;
+    padding: 20px  10px;
+}
+.card-data{
+    display: flex;
+    flex-direction: column;
+    padding-left: 20px;
+    margin-bottom: 10px;
+}
+.card-data h4{
+    font-size: 20px;
+}
+.card-data p{
+    font-size: 16px;
+}
+.card i{
+    font-size: 28px;
+    padding: 13px;
+    margin-top: 20px;
+    height: fit-content;
+    border-radius: 15px;
+}
 .steps{
     padding: 10px 10px;
 }
@@ -1873,11 +1870,11 @@ footer{
     object-fit: cover;
 }
 .foot-1 p{
-  line-height: 25px;
-  font-size: 15px;
-  color: #6b7280;
-  padding-bottom: 100px;
-  width: 170px;
+   line-height: 25px;
+   font-size: 15px;
+   color: #6b7280;
+   padding-bottom: 100px;
+   width: 170px;
 }
 .foot-2{
     padding-top: 10px;
@@ -1918,7 +1915,7 @@ footer{
     padding-top: 20px;
 }
 .footer-box2{
-    text-align: center;
+   text-align: center;
    color: #6b7280;
    padding-bottom: 20px;   
 }

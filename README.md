@@ -12,8 +12,9 @@
   - CSS3
   - JavaScript
 
-    ## Screenshot
+  ## Screenshot
 
+  ![Landing Page](./screenshots/landing-page.png)
 
     ## Live Demo
 
