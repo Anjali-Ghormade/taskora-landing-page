@@ -908,9 +908,9 @@ nav{
        
 }
 .logo img{
-  
+    margin-left: 0;
     height: 70px;
-    width: 120px;
+    width: 170px;
     object-fit: cover;
 }
 .nav-links{
@@ -951,7 +951,7 @@ nav{
 }
 #hambergur{
     display: block;
-    font-size: 5vw;
+    font-size: 6vw;
     color: black;
     font-weight: 800;
     padding-right: 20px;    
@@ -995,14 +995,17 @@ nav{
     font-weight: 700;
 }  
 .top-heading h5{
-    padding: 10px 8px ;
+    padding: 10px 15px ;
     background-color: #e9d5ff;
     height: fit-content;
     border-radius: 30px;
-    margin-left: 120px;
+    margin-left: 130px; 
     width: fit-content;
-    font-size: 14px;
-    margin-top: 20px;
+    font-size: 17px;
+    margin-top: 70px;
+    margin-bottom: 30px; 
+    text-align: center;
+   
 }
 .users{
     display: flex;
@@ -1302,17 +1305,18 @@ footer{
     display: flex;
     flex-direction: column;
     padding: 20px 20px;
-    gap: 30px;
+    gap: 50px;
 }
 .foot-1 img{
-    height: fit-content;
-    width: fit-content;
+    height: 150px;
+    width: 150px;
+    object-fit: contain;
 }
 .foot-1{
     height: 150px;
 }
 .foot-1 p{
-    padding-bottom: 20px;
+    padding-bottom: 50px;
 }
 .foot-2{
     gap: 15px;
